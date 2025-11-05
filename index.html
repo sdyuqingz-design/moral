@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 微信分享元数据 -->
+    <meta property="og:title" content="《社会心理学》课程过程性实践研究被试招募">
+    <meta property="og:description" content="参与我们的研究，探索人类思维的奥秘，同时获得课程过程性学分！">
+    <meta property="og:image" content="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8f46ff2b9bef4025874a856696826d88~tplv-a9rns2rl98-image.image?rcl=20251104115304E2CAD7119B5A1A3B76E6&rk3s=8e244e95&rrcfp=f06b921b&x-expires=1764820398&x-signature=qOYoB1xPK1zThfIAHoPuRkumXiA%3D">
+    <meta property="og:url" content="https://example.com/social-psychology-recruitment">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>《社会心理学》课程过程性实践研究被试招募</title>
+    <!-- Tailwind CSS v3 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- AOS - Animate On Scroll -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    
+    <!-- FormSubmit.co - 免费表单提交服务 -->
+    <script src="https://formsubmit.co/ajax/your@email.com.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#3b82f6',
+                        accent: '#60a5fa',
+                        light: '#f3f4f6',
+                        dark: '#1f2937'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'custom': '0 4px 20px rgba(0, 0, 0, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            }
+            .bg-gradient-blue {
+                background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            }
+        }
+        
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c5c5c5;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a0a0a0;
+        }
+        
+        /* 进度条样式 */
+        .progress-bar {
+            height: 8px;
+            background-color: #e5e7eb;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            height: 100%;
+            background-color: #3b82f6;
+            border-radius: 4px;
+            transition: width 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fa fa-flask text-primary text-2xl mr-2"></i>
+                <h1 class="text-lg font-bold text-primary">社会认知课题组</h1>
+            </div>
+            <div class="flex items-center">
+                <span class="text-sm text-gray-500">山东青年政治学院</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 标题区域 -->
+        <section class="bg-gradient-blue text-white py-12 md:py-20">
+            <div class="container mx-auto px-4 text-center" data-aos="fade-up">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4 text-shadow">《社会心理学》课程过程性实践研究
+                <p class="text-xl md:text-2xl mb-6 opacity-90">思维与道德研究被试招募</p>
+                <div class="max-w-2xl mx-auto">
+                    <p class="text-light mb-8">参与我们的研究，探索人类思维的奥秘，同时获得课程过程性学分！</p>
+                    <div class="flex justify-center">
+                        <a href="#signup" class="bg-white text-primary font-medium px-6 py-3 rounded-lg shadow-md hover:shadow-lg transition duration-300 flex items-center">
+                            <i class="fa fa-paper-plane mr-2"></i>立即报名
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 研究介绍 -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-primary mb-6 text-center">研究介绍</h2>
+                    <div class="bg-light rounded-xl p-6 shadow-custom">
+                        <p class="text-gray-700 mb-4">
+                            本研究由山东青年政治学院社会认知课题组设计，旨在探索个体思维的心理过程，了解相关社会认知和道德情况。通过您的参与，我们希望深入理解人们对各种问题的思考方式，为社会心理学领域的理论发展和实践应用提供科学依据。
+                        </p>
+                        <p class="text-gray-700">
+                            您的参与将需要约半小时的时间，完成几份调查问卷。作为感谢，您将获得部分课程过程性分数。我们承诺对所有参与者的信息严格保密，研究结果仅展现综合数据，不涉及任何个人信息。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 研究内容 -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl font-bold text-primary mb-8 text-center" data-aos="fade-up">研究内容</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    <!-- 内容卡片 1 -->
+                    <div class="bg-white rounded-xl p-6 shadow-custom card-hover" data-aos="fade-up" data-aos-delay="100">
+                        <div class="bg-blue-100 text-primary rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                            <i class="fa fa-question-circle text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">思维方式调查</h3>
+                        <p class="text-gray-600">
+                            通过一系列精心设计的问题，探索您对不同情境的思考模式和认知偏好，了解人类思维的多样性。
+                        </p>
+                    </div>
+                    
+                    <!-- 内容卡片 2 -->
+                    <div class="bg-white rounded-xl p-6 shadow-custom card-hover" data-aos="fade-up" data-aos-delay="200">
+                        <div class="bg-blue-100 text-primary rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                            <i class="fa fa-balance-scale text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">道德判断评估</h3>
+                        <p class="text-gray-600">
+                            探究您在面对道德困境时的判断标准和决策过程，分析社会文化因素对个体道德认知的影响。
+                        </p>
+                    </div>
+                    
+                    <!-- 内容卡片 3 -->
+                    <div class="bg-white rounded-xl p-6 shadow-custom card-hover" data-aos="fade-up" data-aos-delay="300">
+                        <div class="bg-blue-100 text-primary rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                            <i class="fa fa-users text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">社会认知研究</h3>
+                        <p class="text-gray-600">
+                            了解您对社会现象、群体行为的认知和理解，探索社会环境如何塑造个体的认知过程。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 研究流程 -->
+                <div class="mt-12 max-w-3xl mx-auto" data-aos="fade-up">
+                    <h3 class="text-xl font-semibold text-primary mb-6 text-center">研究流程</h3>
+                    <div class="relative">
+                        <!-- 流程线 -->
+                        <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200"></div>
+                        
+                        <!-- 步骤 1 -->
+                        <div class="relative pl-12 pb-8">
+                            <div class="absolute left-0 top-1 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center">1</div>
+                            <h4 class="font-medium text-lg mb-2">知情同意</h4>
+                            <p class="text-gray-600">阅读并签署知情同意书，了解研究详情和您的权利</p>
+                        </div>
+                        
+                        <!-- 步骤 2 -->
+                        <div class="relative pl-12 pb-8">
+                            <div class="absolute left-0 top-1 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center">2</div>
+                            <h4 class="font-medium text-lg mb-2">基本信息问卷</h4>
+                            <p class="text-gray-600">填写基本人口统计学信息（匿名处理）</p>
+                        </div>
+                        
+                        <!-- 步骤 3 -->
+                        <div class="relative pl-12 pb-8">
+                            <div class="absolute left-0 top-1 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center">3</div>
+                            <h4 class="font-medium text-lg mb-2">主体问卷填写</h4>
+                            <p class="text-gray-600">完成3-4份关于思维方式和道德判断的问卷（约40-50分钟）</p>
+                        </div>
+                        
+                        <!-- 步骤 4 -->
+                        <div class="relative pl-12">
+                            <div class="absolute left-0 top-1 bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center">4</div>
+                            <h4 class="font-medium text-lg mb-2">结束与感谢</h4>
+                            <p class="text-gray-600">获得部分课程过程性分数，可选择留下联系方式以获取研究结果摘要</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 参与要求与奖励 -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-2xl font-bold text-primary mb-8 text-center" data-aos="fade-up">参与要求与奖励</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- 参与要求 -->
+                        <div data-aos="fade-up" data-aos-delay="100">
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i class="fa fa-check-circle text-primary mr-2"></i>参与要求
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>山东青年政治学院在校学生</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>正在修读或下学期研修社会心理学课程</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>能够承诺约完整参与时间</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>认真、客观地完成所有问卷内容</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- 参与奖励 -->
+                        <div data-aos="fade-up" data-aos-delay="200">
+                            <h3 class="text-xl font-semibold mb-4 flex items-center">
+                                <i class="fa fa-gift text-primary mr-2"></i>参与奖励
+                            </h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>获得社会心理学课程部分过程性分数</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>深入了解社会心理学研究方法</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>优先获得后续研究参与机会</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-angle-right text-secondary mt-1 mr-2"></i>
+                                    <span>可选：获取研究结果摘要报告</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 保密承诺 -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-primary mb-6 text-center">保密承诺</h2>
+                    <div class="bg-white rounded-xl p-6 shadow-custom">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 text-primary rounded-full w-10 h-10 flex items-center justify-center mr-4">
+                                <i class="fa fa-lock text-lg"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">严格保密措施</h3>
+                        </div>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>采用不记名方式收集所有数据，问卷不包含任何可识别个人身份的信息</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>所有数据将进行匿名化处理，仅用于学术研究目的</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>数据存储在加密服务器中，仅限研究团队成员访问</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>研究结果仅以群体数据形式发表，绝不会泄露任何个人信息</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>研究结束后，原始数据将保存5年，之后将被永久删除</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 招募进度 -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-primary mb-6 text-center">招募进度</h2>
+                    <div class="bg-light rounded-xl p-6 shadow-custom">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="font-medium">已招募人数</span>
+                            <span class="font-bold text-primary" id="recruitment-count">128/200</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-bar-fill" style="width: 64%;"></div>
+                        </div>
+                        <div class="mt-4 text-center text-sm text-gray-500">
+                            招募截止日期：2025年11月10日
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 报名方式 -->
+        <section id="signup" class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-primary mb-6 text-center">报名方式</h2>
+                    <div class="bg-white rounded-xl p-6 shadow-custom">
+                        <div class="mb-6">
+                            <p class="text-gray-700 mb-4">
+                                如果您符合参与要求并愿意加入我们的研究，请通过以下方式报名：
+                            </p>
+                            <div class="flex flex-col md:flex-row gap-4">
+                                <a href="mailto:moralparochialism@outlook.com?subject=社会心理学研究报名&body=您好，我希望参与社会心理学研究。我的姓名是：___，学号是：___，联系方式是：___。" class="flex items-center justify-center bg-primary text-white py-3 px-6 rounded-lg hover:bg-primary/90 transition duration-300">
+                                    <i class="fa fa-envelope mr-2"></i>发送邮件报名
+                                </a>
+                                <a href="weixin://" class="flex items-center justify-center bg-green-600 text-white py-3 px-6 rounded-lg hover:bg-green-700 transition duration-300">
+                                    <i class="fa fa-weixin mr-2"></i>微信联系
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t border-gray-200 pt-6">
+                            <h3 class="text-lg font-semibold mb-4">报名信息</h3>
+                            <form id="signup-form" class="space-y-4" action="https://formsubmit.co/ajax/moralparochialism@outlook.com" method="POST">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">姓名 <span class="text-red-500">*</span></label>
+                                        <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                    </div>
+                                    <div>
+                                        <label for="student-id" class="block text-sm font-medium text-gray-700 mb-1">学号 <span class="text-red-500">*</span></label>
+                                        <input type="text" id="student-id" name="student-id" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="wechat" class="block text-sm font-medium text-gray-700 mb-1">微信号 <span class="text-red-500">*</span></label>
+                                    <input type="text" id="wechat" name="wechat" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">手机号码 <span class="text-red-500">*</span></label>
+                                    <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                </div>
+                                <div>
+                                    <label for="class" class="block text-sm font-medium text-gray-700 mb-1">所在班级 <span class="text-red-500">*</span></label>
+                                    <select id="class" name="class" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary" required>
+                                        <option value="">请选择</option>
+                                        <option value="2025-social-work-1">2025级社会工作1班</option>
+                                        <option value="2025-social-work-2">2025级社会工作2班</option>
+                                        <option value="2025-social-work-3">2025级社会工作3班</option>
+                                        <option value="2025-social-work-4">2025级社会工作4班</option>
+                                    </select>
+                                </div>
+                                <div class="bg-yellow-50 p-4 rounded-lg">
+                                    <p class="text-sm text-yellow-700">
+                                        <i class="fa fa-info-circle mr-1"></i>
+                                        每个相同的姓名或者手机号只能报名1次。报名后，您将在微信中收到报名编号和确认信息。
+                                    </p>
+                                </div>
+                                <input type="hidden" name="_next" value="thank-you.html">
+                                <input type="hidden" name="_subject" id="email-subject" value="《社会心理学》课程过程性实践研究被试报名">
+                                <div class="pt-2">
+                                    <button type="submit" class="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-primary/90 transition duration-300 flex items-center justify-center">
+                                        <i class="fa fa-paper-plane mr-2"></i>提交报名
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-primary mb-6 text-center">联系方式</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-light rounded-xl p-6 shadow-custom flex flex-col items-center text-center">
+                            <div class="bg-blue-100 text-primary rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                                <i class="fa fa-envelope text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2">电子邮箱</h3>
+                            <p class="text-gray-600">moralparochialism@outlook.com</p>
+                        </div>
+                        <div class="bg-light rounded-xl p-6 shadow-custom flex flex-col items-center text-center">
+                            <div class="bg-blue-100 text-primary rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                                <i class="fa fa-weixin text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold mb-2">微信联系</h3>
+                            <p class="text-gray-600">FH17353297060</p>
+                        </div>
+                    </div>
+                    <div class="mt-8 bg-light rounded-xl p-6 shadow-custom text-center" data-aos="fade-up">
+                        <h3 class="text-lg font-semibold mb-3">课题组信息</h3>
+                        <p class="text-gray-600 mb-2">山东青年政治学院 社会认知课题组</p>
+                        <p class="text-gray-600">地址：山东省济南市历下区经十东路16199号</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-primary text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h3 class="text-xl font-semibold mb-4">《社会心理学》课程过程性实践研究
+                <p class="mb-6 opacity-90">
+                    感谢您对我们研究的关注和支持！您的参与对我们至关重要。
+                </p>
+                <div class="flex justify-center space-x-4 mb-6">
+                    <a href="weixin://" class="text-white hover:text-blue-200 transition duration-300">
+                        <i class="fa fa-weixin text-2xl"></i>
+                    </a>
+                    <a href="mailto:moralparochialism@outlook.com" class="text-white hover:text-blue-200 transition duration-300">
+                        <i class="fa fa-envelope text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-white hover:text-blue-200 transition duration-300">
+                        <i class="fa fa-globe text-2xl"></i>
+                    </a>
+                </div>
+                <p class="text-sm opacity-75">
+                    © 2025 山东青年政治学院社会认知课题组 版权所有
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center-center shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+    
+    <!-- 微信分享按钮 -->
+    <button id="wechat-share-btn" class="fixed bottom-6 left-6 bg-green-600 text-white w-12 h-12 rounded-full-full flex items-center justify-center shadow-lg z-40">
+        <i class="fa fa-share-alt text-xl"></i>
+    </button>
+
+    <!-- 报名成功弹窗 -->
+    <div id="success-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl p-8 max-w-md w-full mx-4">
+            <div class="text-center">
+                <div class="bg-green-100 text-green-500 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                    <i class="fa fa-check text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">报名成功！</h3>
+                <p class="text-gray-600 mb-6">
+                    感谢您的参与！我们的研究人员将在3个工作日内与您联系，安排具体的研究时间和地点。
+                </p>
+                <button id="close-modal" class="bg-primary text-white py-2 px-6 rounded-lg hover:bg-primary/90 transition duration-300">
+                    确定
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 微信分享按钮 -->
+    <button id="wechat-share-btn" class="fixed bottom-6 left-6 bg-green-600 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg z-40">
+        <i class="fa fa-share-alt text-xl"></i>
+    </button>
+    
+    <!-- 微信分享引导弹窗 -->
+    <div id="wechat-share-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl p-6 max-w-md w-full mx-4">
+            <div class="text-center">
+                <h3 class="text-xl font-bold mb-4">分享到微信</h3>
+                <div class="bg-gray-100 p-4 rounded-lg mb-6">
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8f46ff2b9bef4025874a856696826d88~tplv-a9rns2rl98-image.image?rcl=20251104115304E2CAD7119B5A1A3B76E6&rk3s=8e244e95&rrcfp=f06b921b&x-expires=1764820398&x-signature=qOYoB1xPK1zThfIAHoPuRkumXiA%3D" alt="V12版本分享图片" class="w-full h-auto rounded">
+                </div>
+                <div class="text-left mb-6">
+                    <p class="text-gray-700 mb-3">在微信中分享本页面的步骤：</p>
+                    <ol class="list-decimal list-inside space-y-2 text-gray-600">
+                        <li>点击右上角的 <i class="fa fa-ellipsis-h text-gray-800"></i> 菜单按钮</li>
+                        <li>选择 <span class="font-medium">"分享到朋友圈"</span> 或 <span class="font-medium">"发送给朋友"</span></li>
+                        <li>添加您的分享内容（可选）</li>
+                        <li>点击 <span class="font-medium">"发送"</span> 完成分享</li>
+                    </ol>
+                </div>
+                <div class="flex justify-center">
+                    <button id="close-share-modal" class="bg-primary text-white py-2 px-6 rounded-lg hover:bg-primary/90 transition duration-300">
+                        我知道了
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 初始化AOS动画库
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // 初始化AOS动画库
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            
+            // 返回顶部按钮
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // 存储已报名的信息
+            let registeredParticipants = JSON.parse(localStorage.getItem('registeredParticipants')) || [];
+            
+            // 表单验证和重复报名检查
+            const nameInput = document.getElementById('name');
+            const phoneInput = document.getElementById('phone');
+            const studentIdInput = document.getElementById('student-id');
+            const emailSubjectInput = document.getElementById('email-subject');
+            
+            function checkDuplicateRegistration() {
+                const name = nameInput.value.trim();
+                const phone = phoneInput.value.trim();
+                
+                if (!name || !phone) {
+                    return false;
+                }
+                
+                // 检查是否已报名
+                const isDuplicate = registeredParticipants.some(participant => 
+                    participant.name === name || participant.phone === phone
+                );
+                
+                if (isDuplicate) {
+                    alert('您已经报名过本研究，无需重复提交。');
+                    return true;
+                }
+                
+                return false;
+            }
+            
+            // 报名表单提交
+            const signupForm = document.getElementById('signup-form');
+            const successModal = document.getElementById('success-modal');
+            const closeModal = document.getElementById('close-modal');
+            const submitButton = signupForm.querySelector('button[type="submit"]');
+            
+            signupForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // 检查是否重复报名
+                if (checkDuplicateRegistration()) {
+                    return;
+                }
+                
+                // 设置动态邮件标题，包含报名者姓名和学号
+                const name = nameInput.value.trim();
+                const studentId = studentIdInput.value.trim();
+                const timestamp = new Date().toLocaleString('zh-CN', { 
+                    year: 'numeric', 
+                    month: '2-digit', 
+                    day: '2-digit',
+                    hour: '2-digit', 
+                    minute: '2-digit', 
+                    second: '2-digit'
+                });
+                
+                emailSubjectInput.value = `[${name}(${studentId})]《社会心理学》课程过程性实践研究被试报名 ${timestamp}`;
+                
+                // 显示加载状态
+                submitButton.disabled = true;
+                submitButton.innerHTML = '<i class="fa fa-spinner fa-spin mr-2"></i>提交中...';
+                
+                // 收集表单数据
+                const formData = new FormData(signupForm);
+                
+                // 使用fetch API发送表单数据
+                fetch(signupForm.action, {
+                    method: signupForm.method,
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                })
+                .then(function(response) {
+                    if (response.ok) {
+                        console.log('表单提交成功');
+                        
+                        // 保存报名信息到本地存储，防止重复提交
+                        const name = nameInput.value.trim();
+                        const phone = phoneInput.value.trim();
+                        const wechat = document.getElementById('wechat').value.trim();
+                        const classValue = document.getElementById('class').value;
+                        
+                        registeredParticipants.push({
+                            name: name,
+                            phone: phone,
+                            wechat: wechat,
+                            class: classValue,
+                            timestamp: new Date().toISOString()
+                        });
+                        
+                        localStorage.setItem('registeredParticipants', JSON.stringify(registeredParticipants));
+                        
+                        // 显示成功弹窗
+                        successModal.classList.remove('hidden');
+                        signupForm.reset();
+                        
+                        // 更新招募进度
+                        updateRecruitmentProgress();
+                        
+                        // 恢复按钮状态
+                        submitButton.disabled = false;
+                        submitButton.innerHTML = '<i class="fa fa-paper-plane mr-2"></i>提交报名';
+                    } else {
+                        return response.json().then(function(data) {
+                            if (data.error) {
+                                throw new Error(data.error);
+                            } else {
+                                throw new Error('表单提交失败');
+                            }
+                        });
+                    }
+                })
+                .catch(function(error) {
+                    console.log('表单提交失败:', error);
+                    alert('提交失败，请稍后再试或直接联系我们的研究人员');
+                    
+                    // 恢复按钮状态
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = '<i class="fa fa-paper-plane mr-2"></i>提交报名';
+                });
+            });
+            
+            closeModal.addEventListener('click', function() {
+                successModal.classList.add('hidden');
+            });
+            
+            // 点击弹窗外部关闭弹窗
+            successModal.addEventListener('click', function(e) {
+                if (e.target === successModal) {
+                    successModal.classList.add('hidden');
+                }
+            });
+            
+            // 微信分享功能
+            const wechatShareBtn = document.getElementById('wechat-share-btn');
+            const wechatShareModal = document.getElementById('wechat-share-modal');
+            const closeShareModal = document.getElementById('close-share-modal');
+            
+            // 检测是否在微信浏览器中
+            function isWeChatBrowser() {
+                const ua = navigator.userAgent.toLowerCase();
+                return ua.indexOf('micromessenger') !== -1;
+            }
+            
+            // 点击分享按钮
+            wechatShareBtn.addEventListener('click', function() {
+                if (isWeChatBrowser()) {
+                    // 在微信浏览器中，显示分享引导
+                    wechatShareModal.classList.remove('hidden');
+                } else {
+                    // 不在微信浏览器中，提示用户
+                    alert('请在微信浏览器中打开本页面以使用分享功能');
+                }
+            });
+            
+            // 关闭分享引导弹窗
+            closeShareModal.addEventListener('click', function() {
+                wechatShareModal.classList.add('hidden');
+            });
+            
+            // 点击分享弹窗外部关闭弹窗
+            wechatShareModal.addEventListener('click', function(e) {
+                if (e.target === wechatShareModal) {
+                    wechatShareModal.classList.add('hidden');
+                }
+            });
+            
+            // 更新招募进度
+            function updateRecruitmentProgress() {
+                const countElement = document.getElementById('recruitment-count');
+                const progressBar = document.querySelector('.progress-bar-fill');
+                
+                // 获取当前进度
+                const currentText = countElement.textContent;
+                const [current, total] = currentText.split('/').map(Number);
+                
+                // 更新进度
+                const newCurrent = current + 1;
+                const percentage = (newCurrent / total) * 100;
+                
+                countElement.textContent = `${newCurrent}/${total}`;
+                progressBar.style.width = `${percentage}%`;
+            }
+        });
+    </script>
+</body>
+</html>
